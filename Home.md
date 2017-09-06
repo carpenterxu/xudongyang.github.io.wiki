@@ -1,3 +1,4 @@
 Welcome to the xudongyang.github.io wiki!
 # mapping 流程里面意外down掉
-检查发现问题出在samtools工具对bam文件排序的过程中，-m 后分配的内存过大（15G）在计算节点上分配内存失败！
+检查发现问题出在samtools工具对bam文件排序的过程中，-m 后分配的内存过大（15G）在计算节点上分配内存失败！报错类型：Segmentation fault 
+应该是出现非法内存访问[非法内存访问](http://blog.chinaunix.net/uid-24347760-id-1989555.html) 
